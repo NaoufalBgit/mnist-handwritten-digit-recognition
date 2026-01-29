@@ -5,8 +5,6 @@
 
 > Classification de chiffres manuscrits avec comparaison de K-Nearest Neighbors, Logistic Regression (OvA/OvO), et Multi-Layer Perceptron.
 
-![MNIST Samples](assets/mnist_samples.png)
-
 ---
 
 ## 🎯 À propos
