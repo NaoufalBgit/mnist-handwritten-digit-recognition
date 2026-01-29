@@ -144,14 +144,6 @@ Confusions les plus fréquentes :
 
 ---
 
-## 📚 Références
-
-1. LeCun, Y., et al. (1998). *Gradient-based learning applied to document recognition*.
-2. Bishop, C. M. (2006). *Pattern Recognition and Machine Learning*.
-3. Goodfellow, I., et al. (2016). *Deep Learning*.
-
----
-
 <p align="center">
-  ⭐ Si ce projet vous aide, n'hésitez pas à lui donner une étoile !
+  ⭐ Si ce projet vous plait, n'hésitez pas à lui donner une étoile !
 </p>
